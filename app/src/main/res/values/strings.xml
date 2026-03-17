@@ -1,0 +1,13 @@
+<resources>
+
+    <string name="app_name">UserRegistration</string>
+    <string name="title_register">Registrasi Pengguna</string>
+    <string name="instruction_register">Isi data diri dengan benar</string>
+
+    <string name="hint_name">Nama Lengkap</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_phone">Nomor Telepon</string>
+
+    <string name="btn_register">Daftar</string>
+
+</resources>
